@@ -1,3 +1,4 @@
+
 def ft_harvest_total() -> None:
     first_day: int = int(input("Day 1 harvest: "))
     second_day: int = int(input("Day 2 harvest: "))
